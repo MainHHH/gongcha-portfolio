@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+
+# 로컬 자격증명·비밀값
+.env
+*.pem
+.aws/
+
+# 빌드·배포 산출물
+*.zip
+__pycache__/
+*.pyc
+.venv/
+
+# AI 에이전트 참고 문서와 지시 파일 (저장소에 올리지 않음)
+docs/AI_참고/
+AGENTS.md
